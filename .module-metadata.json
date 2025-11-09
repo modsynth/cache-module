@@ -1,0 +1,53 @@
+{
+  "name": "cache-module",
+  "version": "0.1.0",
+  "description": "Redis cache client wrapper for Go",
+  "type": "library",
+  "language": "go",
+  "category": "backend",
+  "maintainers": [
+    {
+      "name": "Modsynth Team"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/modsynth/cache-module.git"
+  },
+  "dependencies": {
+    "runtime": [],
+    "external": [
+      "github.com/redis/go-redis/v9"
+    ]
+  },
+  "techStack": [
+    "Go",
+    "Redis"
+  ],
+  "features": [
+    "Redis client wrapper",
+    "Key-value operations",
+    "TTL support",
+    "JSON caching",
+    "Connection pooling"
+  ],
+  "api": {
+    "stability": "experimental",
+    "breaking_changes": []
+  },
+  "documentation": {
+    "readme": "README.md",
+    "examples": "examples/",
+    "godoc": true
+  },
+  "testing": {
+    "coverage_threshold": 80,
+    "frameworks": ["testing"]
+  },
+  "tags": [
+    "cache",
+    "redis",
+    "key-value",
+    "caching"
+  ]
+}
